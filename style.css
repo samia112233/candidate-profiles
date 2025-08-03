@@ -1,0 +1,103 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f8fa;
+  margin: 0;
+  padding: 30px;
+  display: flex;
+  justify-content: center;
+}
+
+#profiles {
+  max-width: 1000px; /* Reduce overall width */
+  width: 100%;
+}
+
+.profile {
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 40px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+  min-height: 600px; /* Increase height slightly */
+}
+
+.profile-left {
+  background-color: white;
+  width: 28%; /* Slightly reduce left width */
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.profile-right {
+  background-color: #e6f0fa;
+  width: 72%; /* Slightly increase right width */
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 24px;
+  color: #222;
+}
+
+.section {
+  margin-bottom: 16px;
+  font-size: 15px;
+}
+
+.section strong {
+  display: block;
+  margin-bottom: 4px;
+  color: #333;
+}
+
+.profile iframe,
+.video-placeholder {
+  width: 100%;
+  height: 280px; /* Slightly taller video area */
+  border: none;
+  border-radius: 8px;
+  background-color: black;
+}
+
+.skill-tag {
+  display: inline-block;
+  background-color: #007bff;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  margin: 4px 6px 4px 0;
+  font-size: 13px;
+}
+
+button, .resume-link {
+  background-color: #007bff;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.rating {
+  font-weight: bold;
+  font-size: 16px;
+  color: #222;
+}
+
+.video-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+}
